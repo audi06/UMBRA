@@ -173,6 +173,14 @@ def xml_bytes(root):
 
 def apply_layout(root, options, width):
 	result = deepcopy(root)
+	if options.get("channelArtwork", "none") != "none":
+		screens = {x.get("name"): x for x in result.findall("screen")}
+		for name in ("ChannelSelection", "ChannelSelectionDefault"):
+			page = screens.get(name)
+			if page is not None:
+				index = list(result).index(page)
+				result.remove(page)
+				result.insert(index, expand_screen(page, screens))
 	if options.get("epgArtwork", "none") != "none":
 		screens = {x.get("name"): x for x in result.findall("screen")}
 		for name in ("EPGSelection", "EPGSearch"):
@@ -184,6 +192,24 @@ def apply_layout(root, options, width):
 	result = apply_media(result, options, width)
 	result = apply_diagnostics(result, options, width)
 	factor = width / 1280
+	for page in result.findall("screen"):
+		if page.get("name") not in ("UmbraMedia_ChannelSelection", "UmbraMedia_ChannelSelectionDefault"):
+			continue
+		portrait = options["channelArtwork"] == "cover"
+		for widget in page.findall("widget[@source='Event']"):
+			tokens = {x.text for x in widget.findall("convert")}
+			x, y = map(int, widget.get("position").split(","))
+			widgetWidth, height = map(int, widget.get("size").split(","))
+			if "Name" in tokens:
+				height = round(96 * factor)
+			elif "InfoLine" in tokens:
+				y = round((190 if portrait else 514) * factor)
+			elif not portrait and tokens.intersection(("Times", "Duration")):
+				y = round(480 * factor)
+			elif not portrait and "FullDescription" in tokens:
+				y, height = round(548 * factor), round(76 * factor)
+			widget.set("position", f"{x},{y}")
+			widget.set("size", f"{widgetWidth},{height}")
 	# Artwork variants must start below the complete event title as well.
 	for page in result.findall("screen"):
 		if page.get("name") not in ("UmbraMedia_EPGSelection", "UmbraMedia_EPGSearch"):

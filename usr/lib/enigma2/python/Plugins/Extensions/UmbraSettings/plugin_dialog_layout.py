@@ -1,6 +1,41 @@
 """Umbra-only dialog geometry and display-text preparation."""
 
-from enigma import ePoint, eSize, eWindow
+from enigma import eLabel, ePoint, eSize, eWindow
+
+
+class ChoiceTitleLayout:
+	@staticmethod
+	def apply(screen):
+		body = screen["text"]
+		if body.getText():
+			return
+		for renderer in screen.renderer:
+			instance = getattr(renderer, "instance", None)
+			if getattr(renderer, "source", None) is screen["Title"] and isinstance(instance, eLabel):
+				title = screen.getTitle()
+				measured = eLabel.calculateTextSize(instance.getFont(), title, instance.size(), True)
+				if measured.width() > instance.size().width():
+					body.setText(title)
+				break
+
+
+class TimeshiftLayout:
+	def __init__(self, screen):
+		self.screen = screen
+		screen.onShow.append(self.dock)
+		self.dock()
+
+	def dock(self):
+		from Screens.InfoBar import InfoBar  # InfoBar instantiates this dialog during its own startup.
+
+		screen = self.screen
+		factor = screen.desktop.size().width() / 1280
+		top = round(414 * factor)
+		for widget in getattr(InfoBar.instance, "additionalWidgets", ()):
+			if dict(widget.skinAttributes).get("backgroundColor") == "UmbraInfoFade":
+				top = widget.instance.position().y()
+				break
+		screen.instance.move(ePoint(screen.instance.position().x(), max(0, top - screen.instance.size().height() - round(8 * factor))))
 
 
 class BitrateLayout:

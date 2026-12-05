@@ -719,8 +719,10 @@ install(self)</applet>
     <widget position="1460,36" size="408,60" font="Regular;40" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" halign="right" source="global.CurrentTime" render="Label">
       <convert type="ClockToText">Format:%a %d.%m.  %H:%M</convert>
     </widget>
-    <widget position="48,168" size="1824,288" font="Regular;44" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" name="text" scrollText="direction=top,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" />
+    <widget position="48,168" size="1824,288" font="Regular;44" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" name="text" />
     <widget position="48,492" size="1824,560" name="list" enableWrapAround="1" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.plugin_dialog_layout import ChoiceTitleLayout
+ChoiceTitleLayout.apply(self)</applet>
     <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
 install(self)</applet>
   </screen>
@@ -803,18 +805,18 @@ install(self)</applet>
     <widget position="1412,200" size="464,276" source="Service" render="Picon" alphatest="blend" scale="1" mode="channelselection">
       <convert type="ServiceName">Reference</convert>
     </widget>
-    <widget position="1360,528" size="1104,128" font="Regular;48" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,528" size="1104,192" font="Regular;48" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,mode=cached,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventName">Name</convert>
     </widget>
-    <widget position="1360,658" size="480,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,728" size="480,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventTime">Times</convert>
       <convert type="ClockToText">Format:%H:%M</convert>
     </widget>
-    <widget position="2120,658" size="344,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="right" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="2120,728" size="344,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="right" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventTime">Duration</convert>
       <convert type="ClockToText">InMinutes</convert>
     </widget>
-    <widget position="1360,730" size="1104,518" font="Regular;38" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,796" size="1104,452" font="Regular;38" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,mode=cached,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventName">FullDescription</convert>
     </widget>
     <widget position="1360,1280" size="1104,10" source="Event" render="Progress" backgroundColor="selection" foregroundColor="muted,accent,horizontal" borderWidth="0" cornerRadius="4">
@@ -833,18 +835,18 @@ install(self)</applet>
     <widget position="1412,200" size="464,276" source="Service" render="Picon" alphatest="blend" scale="1" mode="channelselection">
       <convert type="ServiceName">Reference</convert>
     </widget>
-    <widget position="1360,528" size="1104,128" font="Regular;48" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,528" size="1104,192" font="Regular;48" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,mode=cached,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventName">Name</convert>
     </widget>
-    <widget position="1360,658" size="480,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,728" size="480,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventTime">Times</convert>
       <convert type="ClockToText">Format:%H:%M</convert>
     </widget>
-    <widget position="2120,658" size="344,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="right" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="2120,728" size="344,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="right" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventTime">Duration</convert>
       <convert type="ClockToText">InMinutes</convert>
     </widget>
-    <widget position="1360,730" size="1104,518" font="Regular;38" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,796" size="1104,452" font="Regular;38" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,mode=cached,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventName">FullDescription</convert>
     </widget>
     <widget position="1360,1280" size="1104,10" source="Event" render="Progress" backgroundColor="selection" foregroundColor="muted,accent,horizontal" borderWidth="0" cornerRadius="4">
@@ -861,18 +863,18 @@ install(self)</applet>
     <panel name="UmbraHeader" />
     <widget position="32,164" size="1252,1140" name="list" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="surface" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="0" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" spacingColor="surface" scrollbarOffset="12" />
     <widget position="1360,180" size="1104,620" source="session.VideoPicture" render="Pig" backgroundColor="transparent" />
-    <widget position="1360,832" size="1104,128" font="Regular;48" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,832" size="1104,192" font="Regular;48" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,mode=cached,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventName">Name</convert>
     </widget>
-    <widget position="1360,964" size="480,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,1032" size="480,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventTime">Times</convert>
       <convert type="ClockToText">Format:%H:%M</convert>
     </widget>
-    <widget position="2120,964" size="344,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="right" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="2120,1032" size="344,54" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="right" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventTime">Duration</convert>
       <convert type="ClockToText">InMinutes</convert>
     </widget>
-    <widget position="1360,1028" size="1104,220" font="Regular;38" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
+    <widget position="1360,1100" size="1104,148" font="Regular;38" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,mode=cached,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" textBorderColor="black" textBorderWidth="2" source="Event" render="Label">
       <convert type="EventName">FullDescription</convert>
     </widget>
     <widget position="1360,1280" size="1104,10" source="Event" render="Progress" backgroundColor="selection" foregroundColor="muted,accent,horizontal" borderWidth="0" cornerRadius="4">
@@ -1203,7 +1205,7 @@ install(self)</applet>
     <widget position="1460,36" size="408,60" font="Regular;40" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" halign="right" source="global.CurrentTime" render="Label">
       <convert type="ClockToText">Format:%a %d.%m.  %H:%M</convert>
     </widget>
-    <widget position="48,168" size="1824,1005" name="menu" font="Regular;37" itemHeight="67" padding="28,0" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
+    <widget position="48,168" size="1824,1005" name="menu" font="Regular;37" itemHeight="67" padding="28,0" verticalAlignment="center" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
     <eLabel position="0,1270" size="480,10" backgroundColor="red" zPosition="-1" />
     <widget position="12,1192" size="456,68" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="center" conditional="key_red" source="key_red" render="Label">
       <convert type="ConditionalShowHide" />
@@ -1230,7 +1232,7 @@ install(self)</applet>
     <widget position="1460,36" size="408,60" font="Regular;40" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" halign="right" source="global.CurrentTime" render="Label">
       <convert type="ClockToText">Format:%a %d.%m.  %H:%M</convert>
     </widget>
-    <widget position="48,168" size="1824,1005" name="menu" font="Regular;37" itemHeight="67" padding="28,0" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
+    <widget position="48,168" size="1824,1005" name="menu" font="Regular;37" itemHeight="67" padding="28,0" verticalAlignment="center" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
     <eLabel position="0,1270" size="480,10" backgroundColor="red" zPosition="-1" />
     <widget position="12,1192" size="456,68" font="Regular;36" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" halign="center" conditional="key_red" source="key_red" render="Label">
       <convert type="ConditionalShowHide" />
@@ -3125,7 +3127,9 @@ install(self)</applet>
     <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
 install(self)</applet>
   </screen>
-  <screen position="320,752" size="1920,252" name="TimeshiftState" flags="wfNoBorder" backgroundColor="overlay" zPosition="5" resolution="2560,1440">
+  <screen position="320,560" size="1920,252" name="TimeshiftState" flags="wfNoBorder,wfModal" backgroundColor="overlay" zPosition="5" resolution="2560,1440">
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.plugin_dialog_layout import TimeshiftLayout
+TimeshiftLayout(self)</applet>
     <panel name="UmbraPlaybackStatus" />
     <widget position="448,28" size="1424,96" font="Regular;46" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" noWrap="1" name="eventname" />
     <widget position="48,188" size="1392,12" name="PTSSeekBack" backgroundColor="selection" />
@@ -7767,6 +7771,59 @@ install(self)</applet>
   <screen position="0,0" size="2560,1440" name="DfuLog" flags="wfNoBorder" backgroundColor="UmbraScreen" resolution="2560,1440">
     <panel name="UmbraMenuHeader" />
     <widget position="72,180" size="2416,1116" font="Regular;44" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" scrollText="direction=top,startDelay=4000,stepDelay=80,stepSize=1,endDelay=3000,repeat=-1" name="log" />
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
+install(self)</applet>
+  </screen>
+  <screen position="0,0" size="2560,1440" name="CIselectMainMenu" flags="wfNoBorder" backgroundColor="UmbraScreen" resolution="2560,1440">
+    <panel name="UmbraHeader" />
+    <widget position="48,180" size="2464,1092" name="CiList" font="Regular;46" valueFont="Regular;42" itemHeight="84" padding="28,0" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
+    <panel name="UmbraKeys" />
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
+install(self)</applet>
+  </screen>
+  <screen position="0,0" size="2560,1440" name="CIconfigMenu" flags="wfNoBorder" backgroundColor="UmbraScreen" resolution="2560,1440">
+    <panel name="UmbraHeader" />
+    <widget position="72,180" size="2416,64" font="Regular;44" foregroundColor="muted" transparent="1" alphatest="blend" valign="center" source="CAidList_desc" render="Label" />
+    <widget position="72,260" size="2416,120" font="Regular;44" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" source="CAidList" render="Label" />
+    <widget position="72,420" size="2416,64" font="Regular;44" foregroundColor="muted" transparent="1" alphatest="blend" valign="center" source="ServiceList_desc" render="Label" />
+    <widget position="48,508" size="2464,756" name="ServiceList" font="Regular;46" valueFont="Regular;42" itemHeight="84" padding="28,0" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
+    <widget position="76,528" size="2408,716" font="Regular;44" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" zPosition="2" source="ServiceList_info" render="Label" />
+    <panel name="UmbraKeys" />
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
+install(self)</applet>
+  </screen>
+  <screen position="0,0" size="2560,1440" name="easyCIconfigMenu" flags="wfNoBorder" backgroundColor="UmbraScreen" resolution="2560,1440">
+    <panel name="UmbraHeader" />
+    <widget position="72,180" size="2416,64" font="Regular;44" foregroundColor="muted" transparent="1" alphatest="blend" valign="center" source="CAidList_desc" render="Label" />
+    <widget position="72,260" size="2416,120" font="Regular;44" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" source="CAidList" render="Label" />
+    <widget position="72,420" size="2416,64" font="Regular;44" foregroundColor="muted" transparent="1" alphatest="blend" valign="center" source="ServiceList_desc" render="Label" />
+    <widget position="48,508" size="2464,756" name="ServiceList" font="Regular;46" valueFont="Regular;42" itemHeight="84" padding="28,0" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
+    <widget position="76,528" size="2408,716" font="Regular;44" foregroundColor="foreground" transparent="1" alphatest="blend" valign="top" zPosition="2" source="ServiceList_info" render="Label" />
+    <panel name="UmbraKeys" />
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
+install(self)</applet>
+  </screen>
+  <screen position="0,0" size="2560,1440" name="CAidSelect" flags="wfNoBorder" backgroundColor="UmbraScreen" resolution="2560,1440">
+    <panel name="UmbraHeader" />
+    <widget position="48,180" size="2464,1008" name="list" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="selection" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="16" itemGradientSelected="UmbraListSelection" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" />
+    <widget position="72,1216" size="2416,80" font="Regular;40" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" source="introduction" render="Label" />
+    <panel name="UmbraKeys" />
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
+install(self)</applet>
+  </screen>
+  <screen position="0,0" size="2560,1440" name="myProviderSelection" flags="wfNoBorder" backgroundColor="UmbraScreen" resolution="2560,1440">
+    <panel name="UmbraHeader" />
+    <widget position="48,180" size="2464,1008" name="list" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="surface" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="0" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" spacingColor="surface" scrollbarOffset="12" />
+    <widget position="72,1216" size="2416,80" font="Regular;40" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" source="introduction" render="Label" />
+    <panel name="UmbraKeys" />
+    <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
+install(self)</applet>
+  </screen>
+  <screen position="0,0" size="2560,1440" name="myChannelSelection" flags="wfNoBorder" backgroundColor="UmbraScreen" resolution="2560,1440">
+    <panel name="UmbraHeader" />
+    <widget position="48,180" size="2464,1008" name="list" backgroundColor="surface" foregroundColor="foreground" backgroundColorSelected="surface" foregroundColorSelected="foreground" itemCornerRadius="0" itemCornerRadiusSelected="0" itemSpacing="0,0" scrollbarMode="showOnDemand" scrollbarWidth="8" scrollbarRadius="4" scrollbarForegroundColor="accent" scrollbarBackgroundColor="surface" scrollbarBorderWidth="0" spacingColor="surface" scrollbarOffset="12" />
+    <widget position="72,1216" size="2416,80" font="Regular;40" foregroundColor="foreground" transparent="1" alphatest="blend" valign="center" source="introduction" render="Label" />
+    <panel name="UmbraKeys" />
     <applet type="onLayoutFinish">from Plugins.Extensions.UmbraSettings.fit_lists import install
 install(self)</applet>
   </screen>

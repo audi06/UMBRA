@@ -1,0 +1,615 @@
+# Translations for Umbra.
+# Copyright (C) 2026 OpenATV Team
+# Distributed under the same license as Umbra.
+msgid ""
+msgstr ""
+"Project-Id-Version: Umbra 0.4.25\n"
+"Report-Msgid-Bugs-To: https://github.com/openatv/UMBRA/issues\n"
+"POT-Creation-Date: 2026-09-12 00:00+0000\n"
+"PO-Revision-Date: 2026-11-08 11:04+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.17.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:116
+#, python-format
+msgid "%d personal override"
+msgid_plural "%d personal overrides"
+msgstr[0] "%d persoonlijke instelling"
+msgstr[1] "%d persoonlijke instellingen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:106
+#, python-format
+msgid "%s (RGB)"
+msgstr "%s (RGB)"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:74
+#, python-format
+msgid "%s: expected a text value"
+msgstr "%s: een tekstwaarde verwacht"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:81
+#, python-format
+msgid "%s: expected six RGB hexadecimal digits"
+msgstr "%s: zes hexadecimale RGB cijfers verwacht"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:79
+#, python-format
+msgid "%s: invalid value %r"
+msgstr "%s: ongeldige waarde %r"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+msgid "Accent"
+msgstr "Accent"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:39
+msgid "Active only"
+msgstr "Alleen actieve"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:39
+msgid "All, inactive dimmed"
+msgstr "Alle, niet actieve gedimd"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:18
+msgid "Amber"
+msgstr "Amber"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:166
+msgid "Applying Umbra..."
+msgstr "Umbra activeren..."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:42
+msgid "Artwork in details"
+msgstr "Afbeeldingen in de Details weergave"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:53
+msgid "Background"
+msgstr "Achtergrond"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:25
+msgid "Balanced"
+msgstr "Gemiddeld"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:20
+msgid "Blue"
+msgstr "Blauw"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:17
+msgid "Bordeaux"
+msgstr "Bordeaux"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:14
+msgid "Carbon"
+msgstr "Carbon"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:23
+msgid "Channel list"
+msgstr "Zenderlijst"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:46
+msgid "Channel numbers"
+msgstr "Zendernummers"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:40
+msgid "Classic"
+msgstr "Klassiek"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:25
+msgid "Clear"
+msgstr "Duidelijk"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:32
+msgid "Clock in menus"
+msgstr "Klok in menu's"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:25
+msgid "Color palette"
+msgstr "Kleurenpalet"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:23
+msgid "Colors"
+msgstr "Kleuren"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:43
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:44
+msgid "Columns"
+msgstr "Kolommen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:44
+msgid "Compact"
+msgstr "Compact"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:188
+#, python-format
+msgid "Could not save Umbra: %s"
+msgstr "Umbra kon niet opgeslagen worden: %s"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:158
+#, python-format
+msgid "Could not save style pack: %s"
+msgstr "Style pack kon niet opgeslagen worden: %s"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:40
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:41
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:42
+msgid "Cover"
+msgstr "Cover"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:38
+msgid "Current"
+msgstr "Huidige"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:20
+msgid "Cyan"
+msgstr "Cyaan"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:43
+msgid "Details"
+msgstr "Detailweergave"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:41
+msgid "EPG artwork"
+msgstr "EPG afbeeldingen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:15
+msgid "Emerald"
+msgstr "Smaragd"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:48
+msgid "Encryption"
+msgstr "Codering"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:37
+msgid "Encryption information"
+msgstr "Informatie over de codering"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:44
+msgid "Extended"
+msgstr "Uitgebreid"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:34
+msgid "Extended event description"
+msgstr "Uitgebreide programma omschrijving"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:92
+msgid "File too large"
+msgstr "Bestand te groot"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:95
+msgid "From color palette"
+msgstr "Uit het kleurenpalet"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:34
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:59
+msgid "From style pack"
+msgstr "Uit het style pack"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:43
+msgid "Full screen"
+msgstr "Volledig beeld"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:43
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:44
+msgid "Gallery"
+msgstr "Galerij"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:21
+msgid "Gold"
+msgstr "Goud"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:28
+msgid "Gradients"
+msgstr "Kleurverloop"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:12
+msgid "Graphite"
+msgstr "Grafiet"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:20
+msgid "Green"
+msgstr "Groen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:51
+msgid "Icon"
+msgstr "Icon"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:23
+msgid "Infobar"
+msgstr "Informatiebalk"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:40
+msgid "Infobar layout"
+msgstr "Informatiebalk layout"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:246
+#, python-format
+msgid "Invalid skin baseline %s/%s: %s"
+msgstr "Ongeldige skin basis %s/%s: %s"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:95
+msgid "Invalid style format or name"
+msgstr "Ongeldige Style format of naam"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:23
+msgid "Layout"
+msgstr "Layout"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:105
+msgid ""
+"Leave empty for the style value, otherwise enter six RGB hexadecimal digits."
+msgstr ""
+"Laat leeg voor de style waarde, voer anders zes hexadecimale RGB-cijfers in."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:43
+msgid "Live TV preview"
+msgstr "Live TV preview"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:103
+msgid ""
+"Location, provider, units and update interval are configured only in "
+"OAWeather. The display stays hidden without weather data."
+msgstr ""
+"Locatie, aanbieder, eenheden en update-interval worden uitsluitend in "
+"OAWeather geconfigureerd. Zonder weergegevens blijft de weergave verborgen."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:31
+msgid "Menu width"
+msgstr "Menu breedte"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:13
+msgid "Midnight"
+msgstr "Middernacht"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+msgid "Muted text"
+msgstr "Gedimde tekst"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:134
+msgid "My Umbra"
+msgstr "Mijn Umbra"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:99
+msgid ""
+"Native tuner allocation, SNR, AGC and BER; OpenATV reports unavailable "
+"values."
+msgstr ""
+"Toewijzing van de native tuner, SNR, AGC en BER; OpenATV meld waarden die "
+"niet beschikbaar zijn."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:87
+msgid "OSD resolution"
+msgstr "OSD resolutie"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:32
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:34
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:35
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:36
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:37
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:38
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:39
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:41
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:42
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:45
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:46
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:47
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:48
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:50
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:51
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:25
+msgid "Off"
+msgstr "Aan"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:28
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:32
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:34
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:35
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:37
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:45
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:46
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:47
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:48
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:50
+msgid "On"
+msgstr "Uit"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:40
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:41
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:42
+msgid "Panorama"
+msgstr "Panorama"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:16
+msgid "Petrol"
+msgstr "Petrol"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:49
+msgid "Picon aspect ratio"
+msgstr "Picon aspect ratio"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:45
+msgid "Picons"
+msgstr "Picons"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:53
+msgid "Primary text"
+msgstr "Hoofdtekst"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:33
+msgid "Progress bar thickness"
+msgstr "Voortgangsbalk dikte"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:26
+msgid "Progress color"
+msgstr "Voortgang kleur"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:47
+msgid "Reception type"
+msgstr "Type ontvangst"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:51
+msgid "Recording indicator"
+msgstr "Opname indicatie"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+msgid "Recording text"
+msgstr "Opname tekst"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:21
+msgid "Red"
+msgstr "Rood"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:125
+msgid "Replace all personal overrides with the selected style defaults?"
+msgstr ""
+"Alle persoonlijke instellingen vervangen door de geselecteerde style "
+"default?"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:146
+msgid "Replace this style pack?"
+msgstr "Dit style pack vervangen?"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:75
+msgid "Reset personal overrides to style defaults"
+msgstr "Persoonlijke instellingen resetten naar style default"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:44
+msgid "Rows"
+msgstr "Rijen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:73
+msgid "Save style"
+msgstr "Style opslaan"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:76
+msgid "Save the current appearance as a personal style pack"
+msgstr "De huidige weergave opslaan als persoonlijk style pack"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:290
+#, python-format
+msgid "Saved style pack is missing: %s"
+msgstr "Opgeslagen style pack is niet gevonden: %s"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+msgid "Secondary text"
+msgstr "Secundaire tekst"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:87
+msgid "Section"
+msgstr "Onderdeel"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:53
+msgid "Selection"
+msgstr "Selectie"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:29
+msgid "Selection corners"
+msgstr "Selectie hoekafronding"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:50
+msgid "Show timers"
+msgstr "Timers tonen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:20
+msgid "Skin color"
+msgstr "Skin kleur"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:28
+msgid "Solid color"
+msgstr "Effen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:29
+msgid "Square"
+msgstr "Vierkant"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:31
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:33
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:44
+msgid "Standard"
+msgstr "Standaard"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:39
+msgid "Status icons"
+msgstr "Status icons"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:101
+msgid ""
+"Status, CA system, CAID and provider ID. CA details follow the OpenATV "
+"encryption information setting."
+msgstr ""
+"Status, CA systeem, CAID en provider ID. CA details volgen de OpenATV "
+"instellingen voor decodeer informatie."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:72
+msgid "Style defaults"
+msgstr "Style defaults"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:86
+msgid "Style defaults and personal overrides are stored separately."
+msgstr ""
+"Style defaults en persoonlijke instellingen worden apart van elkaar "
+"opgeslagen."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:299
+msgid "Style names must contain 1 to 80 characters"
+msgstr "Een style naam moet bestaan uit 1 tot 80 tekens"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:86
+msgid "Style pack"
+msgstr "Style pack"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:134
+msgid "Style pack name"
+msgstr "Style pack naam"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:156
+#, python-format
+msgid "Style pack saved: %s"
+msgstr "Style pack opgeslagen: %s"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:263
+msgid "Style packs and personal appearance"
+msgstr "Style packs en persoonlijke instellingen"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:121
+msgid "Style packs not loaded:\n"
+msgstr "Style packs zijn niet geladen:\n"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:218
+#, python-format
+msgid ""
+"Style saved, but live reload did not finish: %s\n"
+"Restart the GUI?"
+msgstr ""
+"Style opgeslagen, maar live actualisering is niet compleet: %s\n"
+"De GUI opnieuw starten?"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:95
+#, python-format
+msgid "Style value: %s"
+msgstr "Style waarde: %s"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:25
+msgid "Subtle"
+msgstr "Subtiel"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:53
+msgid "Surfaces"
+msgstr "Oppervlakken"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:27
+msgid "TV picture behind details"
+msgstr "Tv beeld achter details"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:51
+msgid "Text color"
+msgstr "Tekst kleur"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:30
+msgid "Text size"
+msgstr "Tekst grootte"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:140
+msgid "The name is too long"
+msgstr "De naam is te lang"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:33
+msgid "Thin"
+msgstr "Dun"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:207
+msgid "This Enigma2 version does not support live skin reload."
+msgstr "Deze Enigma2 versie ondersteund geen live skin reload."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:36
+msgid "Tuner / SNR / AGC / BER"
+msgstr "Tuner / SNR / AGC / BER"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:36
+msgid "Tuner and signal information"
+msgstr "Tuner en signaal informatie"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:61
+msgid "Umbra Cinema"
+msgstr "Umbra Cinema"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:63
+msgid "Umbra Clear"
+msgstr "Umbra Clear"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:64
+msgid "Umbra Gallery"
+msgstr "Umbra Galerie"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:60
+msgid "Umbra Graphite"
+msgstr "Umbra Grafiet"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:62
+msgid "Umbra Petrol"
+msgstr "Umbra Petrol"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:235
+msgid "Unknown resolution"
+msgstr "Onbekende resolutie"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:70
+msgid "Unknown style options"
+msgstr "Onbekende style opties"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:88
+msgid ""
+"Use WQHD only with a supported framebuffer. Style packs do not change the "
+"resolution."
+msgstr ""
+"Gebruik WQHD alleen met een ondersteunde framebuffer. Style packs wijzigen "
+"geen resolutie."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:35
+msgid "Video and audio information"
+msgstr "Video en audio informatie"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:43
+msgid "View"
+msgstr "Weergave"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:38
+msgid "Weather at top left"
+msgstr "Weer links boven"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/theme.py:21
+msgid "White"
+msgstr "Wit"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:31
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:33
+msgid "Wide"
+msgstr "Breed"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:38
+msgid "With daily values"
+msgstr "Met dagelijkse waarden"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:38
+msgid "With five-day forecast"
+msgstr "Met 5-daagse voorspelling"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:36
+msgid "With transponder details"
+msgstr "Met transponder gegevens"
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/plugin.py:97
+msgid "Without active e2MDB metadata, the base layout is retained."
+msgstr "Zonder actieve e2MDB metadata, blijft de basis layout ongewijzigd."
+
+#: usr/lib/enigma2/python/Plugins/Extensions/UmbraSettings/styles.py:54
+msgid "Yellow"
+msgstr "Geel"
